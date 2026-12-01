@@ -6,6 +6,7 @@ const links = [
   { href: "/", label: "Kalkulator" },
   { href: "/vlsm", label: "VLSM" },
   { href: "/modul", label: "Modul" },
+  { href: "/kuis", label: "Kuis" },
   { href: "/logs", label: "Logs" },
 ];
 
