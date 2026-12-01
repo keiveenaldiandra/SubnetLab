@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "next lint",
     "preview": "node scripts/preview.cjs",
-    "test": "node --test tests/subnet.test.cjs tests/vlsm.test.cjs tests/logger.test.cjs",
+    "test": "node --test tests/subnet.test.cjs tests/vlsm.test.cjs tests/logger.test.cjs tests/quiz.test.cjs",
     "test:export": "node --test tests/export.test.cjs",
     "test:dev": "node --test tests/dev.test.cjs",
     "typecheck": "tsc --noEmit"
